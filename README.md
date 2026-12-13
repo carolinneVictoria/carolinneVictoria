@@ -16,32 +16,32 @@ Tenho interesse em arquitetura de software, inteligência artificial e boas prá
 
 **Frontend**
 
-\<p>
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg)" />
-\</p>
+<p>
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg)" />
+</p>
 
 **Backend e banco de dados**
 
-\<p>
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" />
-\</p>
+<p>
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" />
+</p>
 
 **Ferramentas e tecnologias**
 
-\<p>
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" />
-&#x20; \<img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" />
-\</p>
+<p>
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" />
+</p>
 
 ---
 
@@ -57,4 +57,4 @@ Tenho interesse em arquitetura de software, inteligência artificial e boas prá
 
 ## 💌 Onde me encontrar
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/carolinne-victória-5b79a3236/](https://www.linkedin.com/in/carolinne-victória-5b79a3236/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Carolinne%20Victória-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Carolinne%20Victória-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:carolinevictoria1224\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Entre%20em%20contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Entre%20em%20contato-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://portfolio-six-sand-d32sjp199c.vercel.app/](https://portfolio-six-sand-d32sjp199c.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfólio-Visitar-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfólio-Visitar-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+<p align="left">   <a href="[https://www.linkedin.com/in/carolinne-victória-5b79a3236/](https://www.linkedin.com/in/carolinne-victória-5b79a3236/)">     <img src="[https://img.shields.io/badge/LinkedIn-Carolinne%20Victória-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Carolinne%20Victória-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   </a>   <a href="mailto\:carolinevictoria1224\@gmail.com">     <img src="[https://img.shields.io/badge/Email-Entre%20em%20contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Entre%20em%20contato-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   </a>   <a href="[https://portfolio-six-sand-d32sjp199c.vercel.app/](https://portfolio-six-sand-d32sjp199c.vercel.app/)">     <img src="[https://img.shields.io/badge/Portfólio-Visitar-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfólio-Visitar-8A2BE2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   </a> </p>
