@@ -17,7 +17,7 @@ Tenho interesse em arquitetura de software, inteligência artificial e boas prá
 **Frontend**
 
 <p>
-&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" />
+&#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg(https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" />
 &#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" />
 &#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" />
 &#x20; <img height="40" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" />
